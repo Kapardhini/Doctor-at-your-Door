@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical History</title>
+  <style>
+    /* Reset some default styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* Navigation bar styles */
+    nav {
+      background-color: #4CAF50;
+      padding: 1.2rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo a {
+      font-size: 1.8rem;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .logo a:hover {
+      color: #d4d4d4;
+    }
+
+    .nav-links {
+      list-style-type: none;
+      display: flex;
+    }
+
+    .nav-links li {
+      margin-left: 2rem;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      position: relative;
+      padding-bottom: 0.5rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      width: 0;
+      height: 2px;
+      background-color: #fff;
+      left: 0;
+      bottom: 0;
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    /* Main content styles */
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+
+    .section {
+      margin-bottom: 3rem;
+    }
+
+    .section h2 {
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .section p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+    }
+
+    /* Presentation elements */
+    .medical-history-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 2rem;
+    }
+
+    .medical-history-table th,
+    .medical-history-table td {
+      padding: 1rem;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .medical-history-table th {
+      background-color: #f5f5f5;
+    }
+
+    .medical-bills {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .medical-bill {
+      background-color: #f5f5f5;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    .medical-bill h3 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+    }
+
+    .medical-bill p {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    /* Responsive styles */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem;
+      }
+
+      .logo {
+        margin-bottom: 1rem;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .nav-links li {
+        margin-left: 0;
+        margin-bottom: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="logo">
+      <a href="index.html">Patient Dashboard</a>
+    </div>
+    <ul class="nav-links">
+      <li><a href="Medical History.html">Medical History</a></li>
+      <li><a href="price-range.html">Price Range</a></li>
+      <li><a href="user-profile.html">User Profile</a></li>
+      <li><a href="Current Diagnoses.html">Current Diagnoses or Diseases</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <div class="section">
+      <h2>Medical History</h2>
+      <p>This section will display the patient's medical history.</p>
+
+      <table class="medical-history-table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Diagnosis</th>
+            <th>Treatment</th>
+            <th>Provider</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>2022-03-15</td>
+            <td>Flu</td>
+            <td>Antivirals</td>
+            <td>Dr. Smith</td>
+          </tr>
+          <tr>
+            <td>2021-08-22</td>
+            <td>Broken Arm</td>
+            <td>Cast</td>
+            <td>Dr. Johnson</td>
+          </tr>
+          <tr>
+            <td>2020-11-05</td>
+            <td>High Blood Pressure</td>
+            <td>Medication</td>
+            <td>Dr. Lee</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="medical-bills">
+        <div class="medical-bill">
+          <h3>Medical Bill #1</h3>
+          <p>Date: 2022-03-15</p>
+          <p>Amount: $150.00</p>
+          <p>Provider: Dr. Smith</p>
+          <p>Description: Flu treatment</p>
+        </div>
+        <div class="medical-bill">
+          <h3>Medical Bill #2</h3>
+          <p>Date: 2021-08-22</p>
+          <p>Amount: $500.00</p>
+          <p>Provider: Dr. Johnson</p>
+          <p>Description: Broken arm treatment</p>
+        </div>
+        <div class="medical-bill">
+          <h3>Medical Bill #3</h3>
+          <p>Date: 2020-11-05</p>
+          <p>Amount: $75.00</p>
+          <p>Provider: Dr. Lee</p>
+          <p>Description: High blood pressure medication</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
